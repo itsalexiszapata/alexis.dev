@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<!-- PROJECT LOGO -->
+<br />
+<div align="center">
+  <a href="https://github.com/itsalexiszapata/alexis.dev">
+    <h1 align="center">💻 ALEXIS.DEV</h1>
+  </a>
 
-## Getting Started
+  <p align="center">
+    Soy Alexis, y aquí encontrarás mi portafolio, habilidades, información de contacto y blog. Explora mi trabajo y contáctame si tienes un proyecto en mente.
+  </p>
 
-First, run the development server:
+  <p align="center">
+    <a href="https://www.linkedin.com/in/alexis-alejandro-zapata">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="display:inline-block;" />
+    </a>
+    <a href="https://github.com/itsalexiszapata">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="display:inline-block;" />
+    </a>
+    <a href="mailto:itsalexiszapata@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" style="display:inline-block;" />
+    </a>
+  </p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<!-- TABLA DE CONTENIDOS -->
+<details>
+  <summary>Tabla de Contenidos</summary>
+  <ol>
+    <li>
+      <a href="#sobre-el-proyecto">Sobre el Proyecto</a>
+      <ul>
+        <li><a href="#construido-con">Construido Con</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#características">Características</a>
+    </li>
+    <li>
+      <a href="#inicio-rápido">Inicio Rápido</a>
+      <ul>
+        <li><a href="#prerrequisitos">Prerrequisitos</a></li>
+        <li><a href="#instalación-y-configuración">Instalación y Configuración</a></li>
+      </ul>
+    </li>
+    <li><a href="#scripts-disponibles">Scripts Disponibles</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ol>
+</details>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+<!-- SOBRE EL PROYECTO -->
+## 💻 Sobre el Proyecto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**alexis.dev** es el sitio web personal y carta de presentación digital de **Alexis Alejandro Zapata** como Desarrollador Full Stack. Está diseñado con un enfoque moderno, minimalista y completamente interactivo para mostrar de forma clara mis proyectos destacados, tecnologías de dominio, certificaciones oficiales y vías de contacto profesional.
 
-## Learn More
+> "El código limpio siempre parece escrito por alguien que se preocupa."
 
-To learn more about Next.js, take a look at the following resources:
+### Construido Con
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Este proyecto aprovecha el ecosistema moderno de React y herramientas de última generación para asegurar un rendimiento óptimo, diseño adaptativo y una experiencia de usuario fluida:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* [![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+* [![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+* [![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+* [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+<!-- CARACTERÍSTICAS -->
+## ✨ Características
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- 🚀 **Desempeño de Vanguardia:** Renderizado y optimización de componentes con Next.js 16.
+- 🎨 **Diseño Moderno & Adaptable:** Estilos minimalistas y elegantes creados con Tailwind CSS v4.
+- 🌓 **Modo Oscuro / Claro:** Soporte completo para cambio de tema dinámico (`next-themes`).
+- 🌐 **Soporte Bilingüe:** Interfaz interactiva disponible en Español e Inglés (`es` / `en`).
+- 💼 **Sección de Proyectos:** Vitrina interactiva con enlaces directos a repositorios y demos en vivo.
+- 🏆 **Certificaciones Oficiales:** Apartado dedicado a cursos, títulos y acreditaciones técnicas.
+- 📱 **Diseño 100% Responsivo:** Adaptado perfectamente a dispositivos móviles, tablets y escritorios.
+
+---
+
+<!-- INICIO RÁPIDO -->
+## 🚀 Inicio Rápido
+
+Sigue estos pasos para obtener una copia local de este portafolio en funcionamiento en tu equipo.
+
+### Prerrequisitos
+
+Asegúrate de tener instalado **Node.js** en tu sistema (se recomienda la versión 18 o superior).
+
+Verifica la versión instalada en la terminal:
+```sh
+node -v

@@ -1,8 +1,54 @@
 @import "tailwindcss";
 
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos personalizados para la barra de desplazamiento */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Fondo de la barra (track) según el tema */
+::-webkit-scrollbar-track {
+    background: #f4f4f5; /* Color claro por defecto (zinc-100) */
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #111827; /* Color oscuro alineado con tu footer/fondo */
+}
+
+/* Diseño de la barra móvil/desplazable (thumb) */
+::-webkit-scrollbar-thumb {
+    background: #d4d4d8; /* zinc-300 */
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #374151; /* zinc-700 */
+}
+
+/* Efecto hover al pasar el cursor sobre la barra */
+::-webkit-scrollbar-thumb:hover {
+    background: #a1a1aa; /* zinc-400 */
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: #4b5563; /* zinc-600 */
+}
+
+@variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #fcfcfc;
+  --foreground: #111827;
+}
+
+.dark {
+  --background: #121212;
+  --foreground: #f3f4f6;
 }
 
 @theme inline {
@@ -12,15 +58,9 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
