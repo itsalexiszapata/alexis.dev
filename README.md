@@ -2,11 +2,11 @@
 <br />
 <div align="center">
   <a href="https://github.com/itsalexiszapata/alexis.dev">
-    <h1 align="center">💻 ALEXIS.DEV</h1>
+    <h1 align="center">ALEXIS.DEV</h1>
   </a>
 
   <p align="center">
-    Soy Alexis, y aquí encontrarás mi portafolio, habilidades, información de contacto y blog. Explora mi trabajo y contáctame si tienes un proyecto en mente.
+    Soy Alexis, y aquí encontrarás mi portafolio, habilidades, información de contacto y blog. Abierto a nuevas oportunidades laborales y colaboraciones con empresas. Explora mi trabajo y contáctame si tienes un proyecto en mente.
   </p>
 
   <p align="center">
@@ -20,7 +20,7 @@
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" style="display:inline-block;" />
     </a>
   </p>
-
+</div>
 <!-- TABLA DE CONTENIDOS -->
 <details>
   <summary>Tabla de Contenidos</summary>
@@ -37,19 +37,18 @@
     <li>
       <a href="#inicio-rápido">Inicio Rápido</a>
       <ul>
-        <li><a href="#prerrequisitos">Prerrequisitos</a></li>
         <li><a href="#instalación-y-configuración">Instalación y Configuración</a></li>
       </ul>
     </li>
-    <li><a href="#scripts-disponibles">Scripts Disponibles</a></li>
-    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="#estado-del-proyecto">Estado del Proyecto</a></li>
+    <li><a href="#licencia">Licencia</a></li>
   </ol>
 </details>
 
 ---
 
 <!-- SOBRE EL PROYECTO -->
-## 💻 Sobre el Proyecto
+## Sobre el Proyecto
 
 **alexis.dev** es el sitio web personal y carta de presentación digital de **Alexis Alejandro Zapata** como Desarrollador Full Stack. Está diseñado con un enfoque moderno, minimalista y completamente interactivo para mostrar de forma clara mis proyectos destacados, tecnologías de dominio, certificaciones oficiales y vías de contacto profesional.
 
@@ -67,27 +66,37 @@ Este proyecto aprovecha el ecosistema moderno de React y herramientas de última
 ---
 
 <!-- CARACTERÍSTICAS -->
-## ✨ Características
+## Características
 
-- 🚀 **Desempeño de Vanguardia:** Renderizado y optimización de componentes con Next.js 16.
-- 🎨 **Diseño Moderno & Adaptable:** Estilos minimalistas y elegantes creados con Tailwind CSS v4.
-- 🌓 **Modo Oscuro / Claro:** Soporte completo para cambio de tema dinámico (`next-themes`).
-- 🌐 **Soporte Bilingüe:** Interfaz interactiva disponible en Español e Inglés (`es` / `en`).
-- 💼 **Sección de Proyectos:** Vitrina interactiva con enlaces directos a repositorios y demos en vivo.
-- 🏆 **Certificaciones Oficiales:** Apartado dedicado a cursos, títulos y acreditaciones técnicas.
-- 📱 **Diseño 100% Responsivo:** Adaptado perfectamente a dispositivos móviles, tablets y escritorios.
+- **Desempeño de Vanguardia:** Renderizado y optimización de componentes con Next.js 16.
+- **Diseño Moderno & Adaptable:** Estilos minimalistas y elegantes creados con Tailwind CSS v4.
+- **Modo Oscuro / Claro:** Soporte completo para cambio de tema dinámico (`next-themes`).
+- **Soporte Bilingüe:** Interfaz interactiva disponible en Español e Inglés (`es` / `en`).
+- **Sección de Proyectos:** Vitrina interactiva con enlaces directos a repositorios y demos en vivo.
+- **Certificaciones Oficiales:** Apartado dedicado a cursos, títulos y acreditaciones técnicas.
+- **Diseño 100% Responsivo:** Adaptado perfectamente a dispositivos móviles, tablets y escritorios.
 
 ---
 
 <!-- INICIO RÁPIDO -->
-## 🚀 Inicio Rápido
+## Instalación y Configuración
 
-Sigue estos pasos para obtener una copia local de este portafolio en funcionamiento en tu equipo.
+Sigue estos pasos para poner en marcha el proyecto localmente.
 
-### Prerrequisitos
-
-Asegúrate de tener instalado **Node.js** en tu sistema (se recomienda la versión 18 o superior).
-
-Verifica la versión instalada en la terminal:
 ```sh
-node -v
+cd alexis.dev
+# O el nombre que le hayas dado al proyecto al clonar el repositorio
+
+# Instala las dependencias
+npm install
+# o
+pnpm install # recomendado
+# o
+yarn install
+
+# Ejecuta el servidor de desarrollo
+npm dev
+# o
+pnpm dev
+# o
+yarn dev
