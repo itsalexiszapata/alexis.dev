@@ -6,7 +6,7 @@ import {
     SiHtml5, SiCss, SiJavascript, SiReact, SiTailwindcss, SiTypescript,
     SiNodedotjs, SiMysql, SiNextdotjs, SiPostgresql, SiPython,
     SiGit, SiGithub, SiTrmnl, SiNpm, SiVercel, SiDotnet, SiAstro, SiDocker,
-    SiFirebase
+    SiFirebase, SiAngular
 } from "react-icons/si";
 import { FaLinkedin, FaPhone, FaFileArrowDown, FaJava, FaWhatsapp } from "react-icons/fa6";
 import { TbBrandReactNative } from "react-icons/tb";
@@ -33,9 +33,9 @@ const translations = {
         },
         hero: {
             available: "Disponible para trabajar",
-            greeting: "Hi, soy",
-            description: "de Monterrey, México. Me interesa el desarrollo y disfruto creando soluciones web interactivas y funcionales. Motivado por el aprendizaje continuo y el desarrollo de software de calidad.",
-            role: "Desarrollador Full Stack",
+            greeting: "Hola, soy", // Corregido para que aparezca correctamente en español
+            description: "de Monterrey, México. Me especializo en interfaces interactivas, soluciones web modernas y su integración con backend. Motivado por el aprendizaje continuo y el desarrollo de software de calidad.",
+            role: "Desarrollador Frontend Junior e Ingeniero en Sistemas Computacionales",
             contact: "Contáctame",
             github: "GitHub",
             linkedin: "LinkedIn",
@@ -56,8 +56,8 @@ const translations = {
         hero: {
             available: "Available for work",
             greeting: "Hi, I'm",
-            description: "from Monterrey, Mexico. I am interested in development and enjoy creating interactive and functional web solutions. Motivated by continuous learning and quality software development.",
-            role: "Full Stack Developer",
+            description: "from Monterrey, Mexico. I specialize in interactive interfaces, modern web solutions, and their backend integration. Motivated by continuous learning and quality software development.",
+            role: "Junior Frontend Developer & Computer Systems Engineer",
             contact: "Contact me",
             github: "GitHub",
             linkedin: "LinkedIn",
@@ -110,6 +110,7 @@ export default function Home() {
             titulo: lang === "es" ? "Aprendiendo" : "Learning",
             colorTitulo: "text-amber-500 dark:text-amber-400",
             tecnologias: [
+                { name: "Angular", icon: <SiAngular className="text-[#DD0031]" />, url: "https://angular.dev/" },
                 { name: "Astro", icon: <SiAstro className="text-[#FF5D01]" />, url: "https://astro.build/" },
                 { name: "Docker", icon: <SiDocker className="text-[#2496ED]" />, url: "https://www.docker.com/" },
                 { name: "React Native", icon: <TbBrandReactNative className="text-[#61DAFB]" />, url: "https://reactnative.dev/" },

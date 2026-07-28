@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Portafolio - Alexis Alejandro",
-  description: "Portafolio - Alexis Alejandro",
+  title: "Alexis Alejandro Zapata - Portafolio",
+  description: "Portafolio de Alexis Alejandro Zapata, desarrollador frontend junior e ingeniero en sistemas computacionales. Especializado en interfaces interactivas, soluciones web modernas y su integración con backend. Motivado por el aprendizaje continuo y el desarrollo de software de calidad.",
   icons: {
     icon: "/favicon.ico",
   },
