@@ -31,15 +31,15 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
 
     const listaProyectos = [
         {
-            titulo: "GeoPulse - Descubrimiento de Eventos",
+            titulo: "AstroCut",
             descripcion: {
-                es: "Plataforma web interactiva para explorar eventos, conciertos y festivales en tiempo real sobre un mapa dinámico. Incluye filtros por categoría, guardado de favoritos y sincronización con Google Calendar.",
-                en: "Interactive web platform to explore events, concerts, and festivals in real-time on a dynamic map. Includes category filters, favorites saving, and Google Calendar synchronization."
+                es: "AstroCut es una herramienta web interactiva orientada al procesamiento de imágenes que permite eliminar fondos de forma automática mediante Inteligencia Artificial directamente en el navegador. Desarrollada con un enfoque de alto rendimiento, combina una interfaz fluida con controles avanzados de edición, recorte y efectos visuales.",
+                en: "AstroCut is an interactive web tool for image processing that allows you to automatically remove backgrounds using Artificial Intelligence directly in the browser. Developed with a high-performance focus, it combines a fluid interface with advanced editing, cropping, and visual effects controls."
             },
-            tags: ["#Next.js", "#TailwindCSS", "#Leaflet", "#TypeScript", "#Zustand", "#Shadcn"],
-            imagen: "/images/geo-pulse.png",
-            github: "https://github.com/itsalexiszapata/geo-pulse",
-            demo: "https://geo-pulse-one.vercel.app/"
+            tags: ["#Astro", "#React", "#TypeScript", "#TailwindCSS"],
+            imagen: "/images/astrocut.png",
+            github: "https://github.com/itsalexiszapata/astrocut",
+            demo: "https://astrocut.vercel.app/"
         },
         {
             titulo: "Springfield Dex - Enciclopedia Interactiva",
@@ -51,7 +51,18 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
             imagen: "/images/springfield-dex.png",
             github: "https://github.com/itsalexiszapata/springfield-dex",
             demo: "https://springfield-dex.vercel.app/"
-        }
+        },
+        {
+            titulo: "GeoPulse - Descubrimiento de Eventos",
+            descripcion: {
+                es: "Plataforma web interactiva para explorar eventos, conciertos y festivales en tiempo real sobre un mapa dinámico. Incluye filtros por categoría, guardado de favoritos y sincronización con Google Calendar.",
+                en: "Interactive web platform to explore events, concerts, and festivals in real-time on a dynamic map. Includes category filters, favorites saving, and Google Calendar synchronization."
+            },
+            tags: ["#Next.js", "#TailwindCSS", "#Leaflet", "#TypeScript", "#Zustand", "#Shadcn"],
+            imagen: "/images/geo-pulse.png",
+            github: "https://github.com/itsalexiszapata/geo-pulse",
+            demo: "https://geo-pulse-one.vercel.app/"
+        },
     ];
 
     const otrosProyectos = [
@@ -88,9 +99,9 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
     // Configuración de efectos hover personalizados al pasar el cursor
     const handleMouseEnter = (e: React.MouseEvent<HTMLDivElement>, titulo: string) => {
         if (titulo.includes("GeoPulse")) {
-            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(59, 130, 246, 0.6), 0 0 35px 12px rgba(59, 130, 246, 0.4)`;
-            e.currentTarget.style.borderColor = "rgba(59, 130, 246, 0.8)";
-        } 
+            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(12, 172, 50, 0.6), 0 0 35px 12px rgba(2, 113, 32, 0.4)`;
+            e.currentTarget.style.borderColor = "rgba(51, 228, 74, 0.8)";
+        }
         else if (titulo.includes("Springfield Dex")) {
             e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(250, 204, 21, 0.7), 0 0 35px 12px rgba(234, 179, 8, 0.4)`;
             e.currentTarget.style.borderColor = "rgba(234, 179, 8, 0.8)";
@@ -103,6 +114,10 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
             e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(236, 72, 153, 0.6), 0 0 35px 12px rgba(236, 72, 153, 0.4)`;
             e.currentTarget.style.borderColor = "rgba(236, 72, 153, 0.8)";
         }
+        else if (titulo.includes("AstroCut")) {
+            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(255, 255, 255, 0.6), 0 0 35px 12px rgba(255, 255, 255, 0.4)`;
+            e.currentTarget.style.borderColor = "rgba(255, 255, 255, 0.8)";
+        }
         else {
             e.currentTarget.style.boxShadow = `0 0 10px 2px rgba(59, 130, 246, 0.5), 0 0 30px 10px rgba(59, 130, 246, 0.3)`;
         }
@@ -114,18 +129,20 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
     };
 
     const getHoverColor = (titulo: string) => {
-        if (titulo.includes("GeoPulse")) return "group-hover:text-blue-600 dark:group-hover:text-blue-400";
+        if (titulo.includes("GeoPulse")) return "group-hover:text-green-600 dark:group-hover:text-green-400";
         if (titulo.includes("Springfield Dex")) return "group-hover:text-yellow-600 dark:group-hover:text-yellow-400";
         if (titulo.includes("Cine Match")) return "group-hover:text-purple-600 dark:group-hover:text-purple-400";
         if (titulo.includes("Couleurs")) return "group-hover:text-pink-600 dark:group-hover:text-pink-400";
+        if (titulo.includes("AstroCut")) return "group-hover:text-cyan-600 dark:group-hover:text-cyan-400";
         return "group-hover:text-blue-600 dark:group-hover:text-blue-400";
     };
 
     const getLinkHoverColor = (titulo: string) => {
-        if (titulo.includes("GeoPulse")) return "group-hover:text-blue-600 dark:group-hover:text-blue-400";
+        if (titulo.includes("GeoPulse")) return "group-hover:text-green-600 dark:group-hover:text-green-400";
         if (titulo.includes("Springfield Dex")) return "group-hover:text-yellow-600 dark:group-hover:text-yellow-400";
         if (titulo.includes("Cine Match")) return "group-hover:text-purple-600 dark:group-hover:text-purple-400";
         if (titulo.includes("Couleurs")) return "group-hover:text-pink-600 dark:group-hover:text-pink-400";
+        if (titulo.includes("AstroCut")) return "group-hover:text-cyan-600 dark:group-hover:text-cyan-400";
         return "group-hover:text-blue-600 dark:group-hover:text-blue-400";
     };
 
@@ -152,9 +169,8 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                         return (
                             <div
                                 key={index}
-                                className={`${cardBaseClass} ${
-                                    isSimpsons ? "hover:bg-yellow-50/90 dark:hover:bg-[#1f1a10]/95" : ""
-                                }`}
+                                className={`${cardBaseClass} ${isSimpsons ? "hover:bg-yellow-50/90 dark:hover:bg-[#1f1a10]/95" : ""
+                                    }`}
                                 style={cardShadowStyle}
                                 onMouseEnter={(e) => handleMouseEnter(e, proyecto.titulo)}
                                 onMouseLeave={handleMouseLeave}
@@ -237,11 +253,10 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                         return (
                             <div
                                 key={index}
-                                className={`${cardBaseClass} ${
-                                    isCouleurs 
-                                        ? "hover:bg-pink-50/50 dark:hover:bg-[#1f121a]/95 transition-all" 
-                                        : ""
-                                }`}
+                                className={`${cardBaseClass} ${isCouleurs
+                                    ? "hover:bg-pink-50/50 dark:hover:bg-[#1f121a]/95 transition-all"
+                                    : ""
+                                    }`}
                                 style={cardShadowStyle}
                                 onMouseEnter={(e) => handleMouseEnter(e, proyecto.titulo)}
                                 onMouseLeave={handleMouseLeave}
@@ -249,10 +264,9 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-zinc-400/30 dark:via-zinc-500/30 to-transparent z-10" />
 
                                 <div>
-                                    <div 
-                                        className={`w-full h-56 sm:h-60 overflow-hidden relative border-b border-zinc-200/50 dark:border-zinc-800/80 flex items-center justify-center ${
-                                            isCouleurs ? "" : "bg-zinc-900"
-                                        }`}
+                                    <div
+                                        className={`w-full h-56 sm:h-60 overflow-hidden relative border-b border-zinc-200/50 dark:border-zinc-800/80 flex items-center justify-center ${isCouleurs ? "" : "bg-zinc-900"
+                                            }`}
                                         style={
                                             isCouleurs
                                                 ? { background: 'linear-gradient(135deg, #c692de 0%, #f9c72a 50%, #0a5f59 100%)' }
@@ -262,11 +276,10 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                                         <img
                                             src={proyecto.imagen}
                                             alt={proyecto.titulo}
-                                            className={`transition duration-500 group-hover:scale-105 ${
-                                                isCouleurs
-                                                    ? "w-full h-full object-contain opacity-95"
-                                                    : "w-full h-full object-cover object-top opacity-95"
-                                            }`}
+                                            className={`transition duration-500 group-hover:scale-105 ${isCouleurs
+                                                ? "w-full h-full object-contain opacity-95"
+                                                : "w-full h-full object-cover object-top opacity-95"
+                                                }`}
                                         />
                                     </div>
 
