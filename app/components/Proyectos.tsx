@@ -31,6 +31,17 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
 
     const listaProyectos = [
         {
+            titulo: "La Moderna MTY",
+            descripcion: {
+                es: "La Moderna MTY es un sitio web sobre un salón de belleza y peluquería ubicado en Monterrey, Nuevo León. Cuenta con una interfaz fluida, atractiva y moderna, optimizada para una experiencia de usuario intuitiva.",
+                en: "La Moderna MTY is a website about a beauty salon and barbershop located in Monterrey, Nuevo León. It has a fluid, attractive, and modern interface, optimized for an intuitive user experience."
+            },
+            tags: ["#React", "#TailwindCSS", "#LucideReact"],
+            imagen: "/images/lamoderna.png",
+            github: "https://github.com/itsalexiszapata/lamoderna-mty",
+            demo: "https://lamoderna-mty.vercel.app/"
+        },
+        {
             titulo: "AstroCut",
             descripcion: {
                 es: "AstroCut es una herramienta web interactiva orientada al procesamiento de imágenes que permite eliminar fondos de forma automática mediante Inteligencia Artificial directamente en el navegador. Desarrollada con un enfoque de alto rendimiento, combina una interfaz fluida con controles avanzados de edición, recorte y efectos visuales.",
@@ -52,6 +63,9 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
             github: "https://github.com/itsalexiszapata/springfield-dex",
             demo: "https://springfield-dex.vercel.app/"
         },
+    ];
+
+    const otrosProyectos = [
         {
             titulo: "GeoPulse - Descubrimiento de Eventos",
             descripcion: {
@@ -63,9 +77,6 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
             github: "https://github.com/itsalexiszapata/geo-pulse",
             demo: "https://geo-pulse-one.vercel.app/"
         },
-    ];
-
-    const otrosProyectos = [
         {
             titulo: "Cine Match",
             descripcion: {
@@ -96,31 +107,10 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
         boxShadow: `0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)`
     };
 
-    // Configuración de efectos hover personalizados al pasar el cursor
-    const handleMouseEnter = (e: React.MouseEvent<HTMLDivElement>, titulo: string) => {
-        if (titulo.includes("GeoPulse")) {
-            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(12, 172, 50, 0.6), 0 0 35px 12px rgba(2, 113, 32, 0.4)`;
-            e.currentTarget.style.borderColor = "rgba(51, 228, 74, 0.8)";
-        }
-        else if (titulo.includes("Springfield Dex")) {
-            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(250, 204, 21, 0.7), 0 0 35px 12px rgba(234, 179, 8, 0.4)`;
-            e.currentTarget.style.borderColor = "rgba(234, 179, 8, 0.8)";
-        }
-        else if (titulo.includes("Cine Match")) {
-            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(168, 85, 247, 0.6), 0 0 35px 12px rgba(168, 85, 247, 0.4)`;
-            e.currentTarget.style.borderColor = "rgba(168, 85, 247, 0.8)";
-        }
-        else if (titulo.includes("Couleurs")) {
-            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(236, 72, 153, 0.6), 0 0 35px 12px rgba(236, 72, 153, 0.4)`;
-            e.currentTarget.style.borderColor = "rgba(236, 72, 153, 0.8)";
-        }
-        else if (titulo.includes("AstroCut")) {
-            e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(255, 255, 255, 0.6), 0 0 35px 12px rgba(255, 255, 255, 0.4)`;
-            e.currentTarget.style.borderColor = "rgba(255, 255, 255, 0.8)";
-        }
-        else {
-            e.currentTarget.style.boxShadow = `0 0 10px 2px rgba(59, 130, 246, 0.5), 0 0 30px 10px rgba(59, 130, 246, 0.3)`;
-        }
+    // Configuración de efectos hover unificados (color azul)
+    const handleMouseEnter = (e: React.MouseEvent<HTMLDivElement>) => {
+        e.currentTarget.style.boxShadow = `0 0 15px 3px rgba(59, 130, 246, 0.5), 0 0 35px 12px rgba(59, 130, 246, 0.25)`;
+        e.currentTarget.style.borderColor = "rgba(59, 130, 246, 0.8)";
     };
 
     const handleMouseLeave = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -128,23 +118,8 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
         e.currentTarget.style.borderColor = "";
     };
 
-    const getHoverColor = (titulo: string) => {
-        if (titulo.includes("GeoPulse")) return "group-hover:text-green-600 dark:group-hover:text-green-400";
-        if (titulo.includes("Springfield Dex")) return "group-hover:text-yellow-600 dark:group-hover:text-yellow-400";
-        if (titulo.includes("Cine Match")) return "group-hover:text-purple-600 dark:group-hover:text-purple-400";
-        if (titulo.includes("Couleurs")) return "group-hover:text-pink-600 dark:group-hover:text-pink-400";
-        if (titulo.includes("AstroCut")) return "group-hover:text-cyan-600 dark:group-hover:text-cyan-400";
-        return "group-hover:text-blue-600 dark:group-hover:text-blue-400";
-    };
-
-    const getLinkHoverColor = (titulo: string) => {
-        if (titulo.includes("GeoPulse")) return "group-hover:text-green-600 dark:group-hover:text-green-400";
-        if (titulo.includes("Springfield Dex")) return "group-hover:text-yellow-600 dark:group-hover:text-yellow-400";
-        if (titulo.includes("Cine Match")) return "group-hover:text-purple-600 dark:group-hover:text-purple-400";
-        if (titulo.includes("Couleurs")) return "group-hover:text-pink-600 dark:group-hover:text-pink-400";
-        if (titulo.includes("AstroCut")) return "group-hover:text-cyan-600 dark:group-hover:text-cyan-400";
-        return "group-hover:text-blue-600 dark:group-hover:text-blue-400";
-    };
+    const hoverColorClass = "group-hover:text-blue-600 dark:group-hover:text-blue-400";
+    const linkHoverColorClass = "group-hover:text-blue-600 dark:group-hover:text-blue-400";
 
     return (
         <div className="space-y-20">
@@ -161,74 +136,67 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                 </div>
 
                 <div className="flex flex-wrap justify-center gap-10 p-4">
-                    {listaProyectos.map((proyecto, index) => {
-                        const isSimpsons = proyecto.titulo.includes("Springfield Dex");
-                        const hoverColorClass = getHoverColor(proyecto.titulo);
-                        const linkHoverColorClass = getLinkHoverColor(proyecto.titulo);
+                    {listaProyectos.map((proyecto, index) => (
+                        <div
+                            key={index}
+                            className={cardBaseClass}
+                            style={cardShadowStyle}
+                            onMouseEnter={handleMouseEnter}
+                            onMouseLeave={handleMouseLeave}
+                        >
+                            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-zinc-400/30 dark:via-zinc-500/30 to-transparent z-10" />
 
-                        return (
-                            <div
-                                key={index}
-                                className={`${cardBaseClass} ${isSimpsons ? "hover:bg-yellow-50/90 dark:hover:bg-[#1f1a10]/95" : ""
-                                    }`}
-                                style={cardShadowStyle}
-                                onMouseEnter={(e) => handleMouseEnter(e, proyecto.titulo)}
-                                onMouseLeave={handleMouseLeave}
-                            >
-                                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-zinc-400/30 dark:via-zinc-500/30 to-transparent z-10" />
-
-                                <div>
-                                    <div className="w-full h-64 bg-zinc-100 dark:bg-zinc-950 overflow-hidden relative">
-                                        <img
-                                            src={proyecto.imagen}
-                                            alt={proyecto.titulo}
-                                            className="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-500"
-                                        />
-                                    </div>
-
-                                    <div className="p-7 space-y-3">
-                                        <h3 className={`text-xl font-bold tracking-tight transition-colors ${hoverColorClass}`}>
-                                            {proyecto.titulo}
-                                        </h3>
-                                        <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                                            {proyecto.descripcion[lang] || proyecto.descripcion.es}
-                                        </p>
-                                    </div>
+                            <div>
+                                <div className="w-full h-64 bg-zinc-100 dark:bg-zinc-950 overflow-hidden relative">
+                                    <img
+                                        src={proyecto.imagen}
+                                        alt={proyecto.titulo}
+                                        className="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-500"
+                                    />
                                 </div>
 
-                                <div className="space-y-0">
-                                    <div className="px-7 pb-6 flex items-center justify-between border-t border-zinc-200/50 dark:border-zinc-800/80 pt-5 text-sm font-medium">
-                                        {proyecto.github && (
-                                            <a
-                                                href={proyecto.github}
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                className={`flex items-center gap-2 text-zinc-700 dark:text-zinc-200 transition ${linkHoverColorClass}`}
-                                            >
-                                                <SiGithub className="text-lg" /> {currentText.codigo}
-                                            </a>
-                                        )}
-                                        {proyecto.demo && (
-                                            <a
-                                                href={proyecto.demo}
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                className={`flex items-center gap-2 text-zinc-700 dark:text-zinc-200 transition ${linkHoverColorClass}`}
-                                            >
-                                                <FiExternalLink className="text-lg" /> {currentText.demo}
-                                            </a>
-                                        )}
-                                    </div>
-
-                                    <div className="bg-zinc-50/60 dark:bg-[#1a2332]/60 px-7 py-4 text-xs text-zinc-600 dark:text-zinc-400 font-mono tracking-wide border-t border-zinc-200/50 dark:border-zinc-800/80 flex flex-wrap gap-x-3 gap-y-1">
-                                        {proyecto.tags.map((tag, tIndex) => (
-                                            <span key={tIndex}>{tag}</span>
-                                        ))}
-                                    </div>
+                                <div className="p-7 space-y-3">
+                                    <h3 className={`text-xl font-bold tracking-tight transition-colors ${hoverColorClass}`}>
+                                        {proyecto.titulo}
+                                    </h3>
+                                    <p className="text-sm text-zinc-600 dark:text-zinc-300 leading-relaxed">
+                                        {proyecto.descripcion[lang] || proyecto.descripcion.es}
+                                    </p>
                                 </div>
                             </div>
-                        );
-                    })}
+
+                            <div className="space-y-0">
+                                <div className="px-7 pb-6 flex items-center justify-between border-t border-zinc-200/50 dark:border-zinc-800/80 pt-5 text-sm font-medium">
+                                    {proyecto.github && (
+                                        <a
+                                            href={proyecto.github}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className={`flex items-center gap-2 text-zinc-700 dark:text-zinc-200 transition ${linkHoverColorClass}`}
+                                        >
+                                            <SiGithub className="text-lg" /> {currentText.codigo}
+                                        </a>
+                                    )}
+                                    {proyecto.demo && (
+                                        <a
+                                            href={proyecto.demo}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className={`flex items-center gap-2 text-zinc-700 dark:text-zinc-200 transition ${linkHoverColorClass}`}
+                                        >
+                                            <FiExternalLink className="text-lg" /> {currentText.demo}
+                                        </a>
+                                    )}
+                                </div>
+
+                                <div className="bg-zinc-50/60 dark:bg-[#1a2332]/60 px-7 py-4 text-xs text-zinc-600 dark:text-zinc-400 font-mono tracking-wide border-t border-zinc-200/50 dark:border-zinc-800/80 flex flex-wrap gap-x-3 gap-y-1">
+                                    {proyecto.tags.map((tag, tIndex) => (
+                                        <span key={tIndex}>{tag}</span>
+                                    ))}
+                                </div>
+                            </div>
+                        </div>
+                    ))}
                 </div>
             </section>
 
@@ -246,19 +214,14 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
 
                 <div className="flex flex-wrap justify-center gap-10 p-4">
                     {otrosProyectos.map((proyecto, index) => {
-                        const hoverColorClass = getHoverColor(proyecto.titulo);
-                        const linkHoverColorClass = getLinkHoverColor(proyecto.titulo);
                         const isCouleurs = proyecto.titulo === "Couleurs";
 
                         return (
                             <div
                                 key={index}
-                                className={`${cardBaseClass} ${isCouleurs
-                                    ? "hover:bg-pink-50/50 dark:hover:bg-[#1f121a]/95 transition-all"
-                                    : ""
-                                    }`}
+                                className={cardBaseClass}
                                 style={cardShadowStyle}
-                                onMouseEnter={(e) => handleMouseEnter(e, proyecto.titulo)}
+                                onMouseEnter={handleMouseEnter}
                                 onMouseLeave={handleMouseLeave}
                             >
                                 <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-zinc-400/30 dark:via-zinc-500/30 to-transparent z-10" />
@@ -277,8 +240,8 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                                             src={proyecto.imagen}
                                             alt={proyecto.titulo}
                                             className={`transition duration-500 group-hover:scale-105 ${isCouleurs
-                                                ? "w-full h-full object-contain opacity-95"
-                                                : "w-full h-full object-cover object-top opacity-95"
+                                                    ? "w-full h-full object-contain opacity-95"
+                                                    : "w-full h-full object-cover object-top opacity-95"
                                                 }`}
                                         />
                                     </div>
