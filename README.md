@@ -45,7 +45,7 @@
   </ol>
 </details>
 
----
+--- 
 
 <!-- SOBRE EL PROYECTO -->
 ## Sobre el Proyecto
