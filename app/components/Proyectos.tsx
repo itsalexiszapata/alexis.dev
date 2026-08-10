@@ -88,17 +88,6 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
             github: "https://github.com/itsalexiszapata/cine-match",
             demo: "https://cine-match-iota.vercel.app/"
         },
-        {
-            titulo: "Couleurs",
-            descripcion: {
-                es: "Aplicación para generar y gestionar paletas de colores, ofreciendo herramientas creativas para diseñadores y desarrolladores.",
-                en: "Application to generate and manage color palettes, offering creative tools for designers and developers."
-            },
-            tags: ["#React", "#TailwindCSS", "#Typescript", "#FramerMotion"],
-            imagen: "/images/couleurs.png",
-            github: "https://github.com/itsalexiszapata/couleurs",
-            demo: "https://itsalexiszapata.github.io/couleurs/"
-        }
     ];
 
     // Estilo base compartido para todas las tarjetas
@@ -240,8 +229,8 @@ export default function Proyectos({ lang = "es" }: ProyectosProps) {
                                             src={proyecto.imagen}
                                             alt={proyecto.titulo}
                                             className={`transition duration-500 group-hover:scale-105 ${isCouleurs
-                                                    ? "w-full h-full object-contain opacity-95"
-                                                    : "w-full h-full object-cover object-top opacity-95"
+                                                ? "w-full h-full object-contain opacity-95"
+                                                : "w-full h-full object-cover object-top opacity-95"
                                                 }`}
                                         />
                                     </div>
