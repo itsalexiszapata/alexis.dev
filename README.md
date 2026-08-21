@@ -1,6 +1,6 @@
 <!-- PROJECT LOGO -->
 <br />
-<div align="center">
+<div align="center"> 
   <a href="https://github.com/itsalexiszapata/alexis.dev">
     <h1 align="center">ALEXIS.DEV</h1>
   </a>
