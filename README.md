@@ -6,7 +6,7 @@
   </a>
 
   <p align="center">
-    Soy Alexis, y aquí encontrarás mi portafolio, habilidades, información de contacto y blog. Abierto a nuevas oportunidades laborales y colaboraciones con empresas. Explora mi trabajo y contáctame si tienes un proyecto en mente.
+    Soy Alexis, y aquí encontrarás mi portafolio, habilidades, información de contacto y blog. Abierto a nuevas oportunidades laborales y colaboraciones con empresas. Explora mi trabajo y contáctame si tienes un proyecto en mente. 
   </p>
 
   <p align="center">
