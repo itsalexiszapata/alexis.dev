@@ -2,7 +2,7 @@
 <br />
 <div align="center"> 
   <a href="https://github.com/itsalexiszapata/alexis.dev">
-    <h1 align="center">ALEXIS.DEV</h1>
+    <h1 align="center">ALEXIS.DEV</h1> 
   </a>
 
   <p align="center">
